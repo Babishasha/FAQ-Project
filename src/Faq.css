@@ -1,0 +1,14 @@
+.faq{
+    background-color: white;
+    border-radius: 20px;
+    width: 100%;
+    padding: 2em;
+}
+.faq>div{
+    display: flex;
+    gap: 1em;
+}
+
+.faq>div>img{
+    width: 30px;
+}

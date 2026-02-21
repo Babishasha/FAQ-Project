@@ -1,0 +1,15 @@
+.adv > div{
+   display: flex;
+   justify-content: space-between; 
+   margin-top: 1em;
+   margin-bottom: 1em;
+}
+.hide{
+    display: none;
+}
+.show{
+    display: block;
+}
+hr{
+    margin-top: 1em;
+}

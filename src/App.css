@@ -1,0 +1,13 @@
+.cont{
+  height: 100vh;
+  background-color: hsl(275, 100%, 97%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./background-pattern-desktop.svg");
+  background-repeat: no-repeat;
+  background-size: 100%;
+}
+.cont>div{
+  width: 40%;
+}
